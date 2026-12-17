@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "omnichannel-website-skills",
+  "version": "1.0.0",
+  "description": "Agent skills for omnichannel.cx - site search, page-as-Markdown retrieval, surface discovery, and preparing a contact enquiry for a human to submit.",
+  "author": {
+    "name": "omnichannel",
+    "url": "https://omnichannel.cx"
+  },
+  "homepage": "https://omnichannel.cx/developers",
+  "repository": "https://github.com/omnichannel-com/website-skills",
+  "license": "MIT",
+  "keywords": [
+    "omnichannel.cx",
+    "agent-skills",
+    "mcp",
+    "model-context-protocol",
+    "site-search",
+    "llms-txt"
+  ],
+  "extensions": {
+    "cx.omnichannel.site": {
+      "skills": [
+        "./skills/site-search/SKILL.md",
+        "./skills/site-content-markdown/SKILL.md",
+        "./skills/site-content-index/SKILL.md",
+        "./skills/resource-discovery/SKILL.md",
+        "./skills/contact-enquiry/SKILL.md"
+      ]
+    }
+  }
+}
